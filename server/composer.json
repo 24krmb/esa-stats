@@ -1,0 +1,8 @@
+{
+    "name": "esa-stats/fetcher",
+    "description": "ESA 统计系统 - 后端数据抓取（仅服务器端使用，不对外暴露）",
+    "require": {
+        "php": ">=8.0",
+        "alibabacloud/esa-20240910": "^3.12"
+    }
+}
